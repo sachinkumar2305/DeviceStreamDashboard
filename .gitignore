@@ -1,0 +1,24 @@
+# Node modules
+**/node_modules
+
+# Build outputs
+client-dist
+build-artifact
+dashboard-app/client/dist
+
+# Local dev / env
+.env
+*.local
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Editor / IDE
+.vscode/
+/.idea/

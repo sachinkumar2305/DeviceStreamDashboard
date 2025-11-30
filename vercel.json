@@ -1,0 +1,11 @@
+{
+  "version": 2,
+  "builds": [
+    { "src": "dashboard-app/client/package.json", "use": "@vercel/static-build", "config": { "distDir": "dist" } },
+    { "src": "api/replay-data.js", "use": "@vercel/node" }
+  ],
+  "routes": [
+    { "src": "/api/replay-data", "dest": "/api/replay-data.js" },
+    { "src": "/(.*)", "dest": "/dashboard-app/client/dist/$1" }
+  ]
+}
